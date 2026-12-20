@@ -4,7 +4,7 @@
 
 ## 下载游戏
 
-前往 [Releases](https://github.com/lwwlp/WingsOfDawn-releases/releases/latest)，下载 `破晓之翼.exe`，双击运行。
+前往 [Releases](https://github.com/lwwlp/WingsOfDawn-releases/releases/latest)，下载 `WingsOfDawn.exe`，可重命名为“破晓之翼.exe”，双击运行。
 
 适用于 Windows 64 位。存档和设置保存在程序同级目录，请选择有写入权限的位置。
 
